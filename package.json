@@ -1,0 +1,24 @@
+{
+  "name": "arbora-guard-3d-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ARBORA-GUARD Interactive 3D Showcase & Procedural GLB Pipeline",
+  "scripts": {
+    "build:model": "node scripts/build-model.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.1.0",
+    "@gltf-transform/extensions": "^4.1.0",
+    "@gltf-transform/functions": "^4.1.0",
+    "draco3dgltf": "^1.5.7",
+    "pngjs": "^7.0.0",
+    "vite": "^6.2.0"
+  }
+}
